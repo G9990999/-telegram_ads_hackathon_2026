@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: tg_ads_hack
+Version: 0.1.0
+Summary: Telegram Ads Reach Prediction
+Requires-Python: >=3.10
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: mlflow
+Requires-Dist: pytest
+Requires-Dist: hypothesis

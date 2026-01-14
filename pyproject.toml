@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg_ads_hack"
+version = "0.1.0"
+description = "Telegram Ads Reach Prediction"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "fastapi",
+    "uvicorn",
+    "mlflow",
+    "pytest",
+    "hypothesis[pandas]"
+
+]
+
+[tool.setuptools]
+packages = ["app", "utils", "scripts", "pipelines"]
